@@ -1,17 +1,9 @@
 # ✈️ Cronograma de Arribos Diarios - La Serena (SCSE / LSC)
 
-Última actualización del reporte: `2026-12-16 01:36:33 (Hora Local Chile)`
+Última actualización del reporte: `2026-12-16 12:44:35 (Hora Local Chile)`
 
 | Aerolínea | Vuelo | Origen | Fecha | Hora Real/Est. | Cinta | Estado |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| <img src="LATAM.jpg" width="70" alt="LATAM"> | **LA 100** | SANTIAGO | 16-12-2026 | 07:09 | 🧳 2 | ⚪ Programado |
-| <img src="JetSmart.jpg" width="70" alt="JetSmart"> | **JA 902** | SANTIAGO | 16-12-2026 | 09:00 | 🧳 1 | ⚪ Programado |
-| <img src="JetSmart.jpg" width="70" alt="JetSmart"> | **JA 321** | ANTOFAGASTA | 16-12-2026 | 09:10 | 🧳 2 | ⚪ Programado |
-| <img src="LATAM.jpg" width="70" alt="LATAM"> | **LA 316** | SANTIAGO | 16-12-2026 | 10:08 | 🧳 1 | ⚪ Programado |
-| <img src="SKY.jpg" width="70" alt="Sky"> | **H2 1747** | CALAMA | 16-12-2026 | 10:25 | 🧳 2 | ⚪ Programado |
-| <img src="SKY.jpg" width="70" alt="Sky"> | **H2 1720** | SANTIAGO | 16-12-2026 | 10:45 | 🧳 1 | ⚪ Programado |
-| <img src="JetSmart.jpg" width="70" alt="JetSmart"> | **JA 612** | SANTIAGO | 16-12-2026 | 12:19 | 🧳 2 | ⚪ Programado |
-| <img src="LATAM.jpg" width="70" alt="LATAM"> | **LA 102** | SANTIAGO | 16-12-2026 | 12:27 | 🧳 1 | ⚪ Programado |
 | <img src="LATAM.jpg" width="70" alt="LATAM"> | **LA 104** | SANTIAGO | 16-12-2026 | 15:11 | 🧳 2 | ⚪ Programado |
 | <img src="SKY.jpg" width="70" alt="Sky"> | **H2 1721** | IQUIQUE | 16-12-2026 | 15:54 | 🧳 1 | ⚪ Programado |
 | <img src="JetSmart.jpg" width="70" alt="JetSmart"> | **JA 668** | CONCEPCION (CCP) | 16-12-2026 | 16:26 | 🧳 2 | ⚪ Programado |
