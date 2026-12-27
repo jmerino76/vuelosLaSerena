@@ -1,11 +1,14 @@
 # ✈️ Cronograma de Arribos Diarios - La Serena (SCSE / LSC)
 
-Última actualización del reporte: `2026-12-27 00:32:25 (Hora Local Chile)`
+### 📊 Resumen Estadístico Diario:
+* **Vuelos totales programados para hoy (27-12-2026):** `17`
+
+Última actualización del reporte: `2026-12-27 08:43:29 (Hora Local Chile)`
 
 | Aerolínea | Vuelo | Origen | Fecha | Hora Real/Est. | Cinta | Estado |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| <img src="LATAM.jpg" width="70" alt="LATAM"> | **LA 100** | SANTIAGO | 27-12-2026 | 09:22 | 🧳 2 | ⚪ Programado |
-| <img src="JetSmart.jpg" width="70" alt="JetSmart"> | **JA 610** | SANTIAGO | 27-12-2026 | 09:26 | 🧳 1 | ⚪ Programado |
+| <img src="LATAM.jpg" width="70" alt="LATAM"> | **LA 100** | SANTIAGO | 27-12-2026 | 09:11 | 🧳 2 | ⚪ Programado |
+| <img src="JetSmart.jpg" width="70" alt="JetSmart"> | **JA 610** | SANTIAGO | 27-12-2026 | 09:22 | 🧳 1 | ⚪ Programado |
 | <img src="JetSmart.jpg" width="70" alt="JetSmart"> | **JA 611** | IQUIQUE | 27-12-2026 | 11:42 | 🧳 2 | ⚪ Programado |
 | <img src="LATAM.jpg" width="70" alt="LATAM"> | **LA 102** | SANTIAGO | 27-12-2026 | 12:43 | 🧳 1 | ⚪ Programado |
 | <img src="SKY.jpg" width="70" alt="Sky"> | **H2 1743** | CALAMA | 27-12-2026 | 13:18 | 🧳 2 | ⚪ Programado |
