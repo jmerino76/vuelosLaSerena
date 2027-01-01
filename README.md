@@ -1,12 +1,10 @@
 # ✈️ Cronograma de Arribos Diarios - La Serena (SCSE / LSC)
 
-Última actualización del reporte: `2027-01-01 01:35:08 (Hora Local Chile)`
+Última actualización del reporte: `2027-01-01 10:34:12 (Hora Local Chile)`
 
 | Aerolínea | Vuelo | Origen | Fecha | Hora Real/Est. | Cinta | Estado |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| <img src="LATAM.jpg" width="70" alt="LATAM"> | **LA 100** | SANTIAGO | 01-01-2027 | 09:16 | 🧳 2 | ⚪ Programado |
-| <img src="LATAM.jpg" width="70" alt="LATAM"> | **LA 326** | SANTIAGO | 01-01-2027 | 10:35 | 🧳 1 | ⚪ Programado |
-| <img src="SKY.jpg" width="70" alt="Sky"> | **H2 1741** | CALAMA | 01-01-2027 | 11:27 | 🧳 2 | ⚪ Programado |
+| <img src="SKY.jpg" width="70" alt="Sky"> | **H2 1741** | CALAMA | 01-01-2027 | 11:16 | 🧳 2 | ⚪ Programado |
 | <img src="LATAM.jpg" width="70" alt="LATAM"> | **LA 139** | ANTOFAGASTA | 01-01-2027 | 15:03 | 🧳 1 | ⚪ Programado |
 | <img src="LATAM.jpg" width="70" alt="LATAM"> | **LA 104** | SANTIAGO | 01-01-2027 | 15:26 | 🧳 2 | ⚪ Programado |
 | <img src="LATAM.jpg" width="70" alt="LATAM"> | **LA 159** | CALAMA | 01-01-2027 | 16:03 | 🧳 1 | ⚪ Programado |
