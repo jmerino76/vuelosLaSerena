@@ -1,11 +1,10 @@
 # ✈️ Cronograma de Arribos Diarios - La Serena (SCSE / LSC)
 
-Última actualización del reporte: `2027-01-02 00:58:54 (Hora Local Chile)`
+Última actualización del reporte: `2027-01-02 09:05:31 (Hora Local Chile)`
 
 | Aerolínea | Vuelo | Origen | Fecha | Hora Real/Est. | Cinta | Estado |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| <img src="LATAM.jpg" width="70" alt="LATAM"> | **LA 100** | SANTIAGO | 02-01-2027 | 07:09 | 🧳 2 | ⚪ Programado |
-| <img src="SKY.jpg" width="70" alt="Sky"> | **H2 212** | SANTIAGO | 02-01-2027 | 10:02 | 🧳 1 | ⚪ Programado |
+| <img src="SKY.jpg" width="70" alt="Sky"> | **H2 212** | SANTIAGO | 02-01-2027 | 10:19 | 🧳 1 | ⚪ Programado |
 | <img src="LATAM.jpg" width="70" alt="LATAM"> | **LA 102** | SANTIAGO | 02-01-2027 | 10:21 | 🧳 2 | ⚪ Programado |
 | <img src="JetSmart.jpg" width="70" alt="JetSmart"> | **JA 600** | SANTIAGO | 02-01-2027 | 10:39 | 🧳 1 | ⚪ Programado |
 | <img src="JetSmart.jpg" width="70" alt="JetSmart"> | **JA 601** | CALAMA | 02-01-2027 | 11:00 | 🧳 2 | ⚪ Programado |
